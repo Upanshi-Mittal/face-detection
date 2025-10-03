@@ -1,0 +1,21 @@
+we detect everything using haar cascades it is like an ai
+
+we can do things like---
+1. face detection
+2. eye detection
+3. smile detection
+
+and then draw a box
+and end the program
+
+haar cascode--
+pre trained model
+work real time and fast 
+can work without internet + open source
+
+
+# this function used to detect the faces
+faces=face_cascade.detectMultiScale(gray,1.1,4)
+1.1---it is the scale factor and it also a balanced number and bect
+4----min. neighbours---4 baar single row m check krega ye
+
